@@ -1,0 +1,224 @@
+:root {
+    --forest: #1f3d2e;
+    --moss: #4f7a4a;
+    --sage: #eef2ea;
+    --walnut: #5a3b26;
+    --tan: #a8794e;
+    --card: #fdfdfb;
+    --ink: #2b2a26;
+    --muted: #6b6a63;
+    --line: #d9ddd2;
+    --error: #9b3b2e;
+    --error-bg: #f8e9e6;
+    --ok: #2f6b3c;
+    --ok-bg: #e4f1e6;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+    color: var(--ink);
+    background: var(--sage);
+}
+
+.page {
+    display: grid;
+    grid-template-columns: minmax(280px, 5fr) 7fr;
+    min-height: 100vh;
+}
+
+/* ---------- Left brand panel ---------- */
+.brand {
+    background: var(--forest);
+    color: #f2f4ee;
+    padding: 56px 48px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.brand h1 {
+    font-family: "Fraunces", Georgia, "Times New Roman", serif;
+    font-size: clamp(2rem, 3.2vw, 2.9rem);
+    line-height: 1.1;
+    font-weight: 600;
+    margin: 0 0 16px;
+}
+
+.brand p {
+    margin: 0;
+    max-width: 30ch;
+    line-height: 1.6;
+    color: #c9d4c4;
+}
+
+/* Row of book spines along the bottom of the panel */
+.shelf {
+    display: flex;
+    align-items: flex-end;
+    gap: 6px;
+    margin: 40px -48px 0;
+    padding: 0 48px;
+    border-bottom: 10px solid var(--walnut);
+}
+
+.shelf span {
+    display: block;
+    width: 34px;
+    border-radius: 3px 3px 0 0;
+}
+
+.shelf span:nth-child(1) { height: 120px; background: var(--moss); }
+.shelf span:nth-child(2) { height: 160px; background: var(--tan); width: 28px; }
+.shelf span:nth-child(3) { height: 140px; background: #7da575; }
+.shelf span:nth-child(4) { height: 175px; background: var(--walnut); width: 40px; }
+.shelf span:nth-child(5) { height: 130px; background: #c7a27c; width: 26px; }
+.shelf span:nth-child(6) { height: 155px; background: var(--moss); }
+.shelf span:nth-child(7) { height: 115px; background: #8a5d3b; width: 30px; }
+.shelf span:nth-child(8) { height: 150px; background: #9bbd93; }
+
+/* ---------- Right form area ---------- */
+.main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+}
+
+.card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 40px 36px;
+    box-shadow: 0 10px 30px rgba(31, 61, 46, 0.08);
+}
+
+.card.wide { max-width: 640px; }
+
+.card h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-size: 1.7rem;
+    font-weight: 600;
+    margin: 0 0 6px;
+    color: var(--forest);
+}
+
+.card .sub {
+    margin: 0 0 28px;
+    color: var(--muted);
+}
+
+.field { margin-bottom: 18px; }
+
+.field label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: var(--walnut);
+}
+
+.field input {
+    width: 100%;
+    padding: 12px 14px;
+    font: inherit;
+    color: var(--ink);
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field input:focus {
+    outline: none;
+    border-color: var(--moss);
+    box-shadow: 0 0 0 3px rgba(79, 122, 74, 0.22);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0 18px;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 13px 18px;
+    font: inherit;
+    font-weight: 600;
+    color: #fff;
+    background: var(--moss);
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.btn:hover { background: var(--forest); }
+
+.btn:focus-visible {
+    outline: 3px solid var(--tan);
+    outline-offset: 2px;
+}
+
+.switch {
+    margin: 24px 0 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.95rem;
+}
+
+.switch a {
+    color: var(--walnut);
+    font-weight: 600;
+    text-underline-offset: 3px;
+}
+
+.switch a:hover { color: var(--forest); }
+
+/* ---------- Messages ---------- */
+.alert {
+    padding: 12px 14px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.alert-danger {
+    background: var(--error-bg);
+    color: var(--error);
+    border: 1px solid #e8c5bf;
+}
+
+.alert-success {
+    background: var(--ok-bg);
+    color: var(--ok);
+    border: 1px solid #bfdcc5;
+}
+
+.alert ul { margin: 0; padding-left: 18px; }
+.alert a { color: inherit; font-weight: 600; }
+
+/* ---------- Small screens ---------- */
+@media (max-width: 860px) {
+    .page { grid-template-columns: 1fr; }
+    .brand { padding: 32px 24px 0; }
+    .brand p { display: none; }
+    .brand h1 { margin-bottom: 20px; }
+    .shelf { margin: 0 -24px; padding: 0 24px; }
+    .shelf span { transform: scaleY(0.45); transform-origin: bottom; }
+    .card { padding: 28px 22px; }
+}
+
+@media (max-width: 520px) {
+    .grid { grid-template-columns: 1fr; }
+}
