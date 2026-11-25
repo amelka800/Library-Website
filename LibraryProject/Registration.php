@@ -206,7 +206,40 @@
         </main>
 
     </div>
-</body>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-col">
+            <h3>Library</h3>
+            <ul>
+                <li><a href="main.php">Home</a></li>
+                <li><a href="Login.php">Log in</a></li>
+                <li><a href="Registration.php">Create an account</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Contact</h3>
+            <ul>
+                <li><a href="tel:+353871234567">+353 87 123 4567</a></li>
+                <li><a href="mailto:info@library.ie">info@library.ie</a></li>
+                <li>23 Square Drive, Courts, Dublin, Ireland</li>
+            </ul>
+        </div>
+
+        <div class="footer-col">
+            <h3>Opening hours</h3>
+            <ul>
+                <li>Mon to Fri: 9:00 to 18:00</li>
+                <li>Saturday: 10:00 to 16:00</li>
+                <li>Sunday: Closed</li>
+            </ul>
+        </div>
+        </div>
+        
+        <hr>
+        <p class="footer-cr">@2026 All rights reserved</p>
+    </footer>
 
 
     
