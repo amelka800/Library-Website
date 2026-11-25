@@ -44,6 +44,17 @@
                     array_push($error, "Mobile number must be 10 characters long");
                 }
 
+                // unique username 
+                $check = $conn->prepare("SELECT 1 FROM users WHERE Username = ?");
+                $check->bind_param("s", $username);
+                $check->execute();
+                $check->store_result();
+
+                if ($check->num_rows > 0) {
+                    $error[] = "That username is already taken. Please choose another.";
+                }
+                $check->close();
+
                 
                 // count amount of errors to see if any are present
                 if(count($error)==0){

@@ -1,1 +1,0 @@
-<?php echo password_hash('dt211', PASSWORD_DEFAULT);
