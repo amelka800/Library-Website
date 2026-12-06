@@ -1,5 +1,5 @@
 # Library-Website
-A library website made using PHP, SQL, XAMPP database and HTML featuring a login, registration, search and reserve feature\p
+A library website made using PHP, SQL, XAMPP database and HTML.
 LibraryNew implements raw php and html to create the functions including:
 | Function  | Use |
 | ------------- | ------------- |
@@ -11,3 +11,4 @@ LibraryNew implements raw php and html to create the functions including:
 | Reserve | Reserve a book that isnt already reserved |
 | View Borrowed | View books currently borrowed by the logged in user |
 
+LibraryImproved is a user friendly version of the website where AI was used to enhance the websites appearance while keeping the functions the same. 
