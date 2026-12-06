@@ -11,4 +11,4 @@ LibraryNew implements raw php and html to create the functions including:
 | Reserve | Reserve a book that isnt already reserved |
 | View Borrowed | View books currently borrowed by the logged in user |
 
-LibraryImproved is a user friendly version of the website where AI was used to enhance the websites appearance while keeping the functions the same. 
+LibraryImproved is a user friendly version of the website where AI was used to enhance the websites appearance while keeping the functions the same. The main difference was implementing a CSS file.
